@@ -14,6 +14,10 @@
     "TravelTechCrm-WorkFlowOptimization": {
       "title": "Travel Tech CRM & Workflow Strategy",
       "focus": "CRM strategy, sales processes and KPI frameworks"
+    },
+    "WordRava-for-ChatGPT": {
+      "title": "WordRava for ChatGPT",
+      "focus": "WordPress management via MCP, OAuth and native operations"
     }
   }
 }

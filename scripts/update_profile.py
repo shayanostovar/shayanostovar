@@ -20,10 +20,12 @@ CONFIG = ROOT / "profile-projects.json"
 START, END = "<!-- AUTO:START -->", "<!-- AUTO:END -->"
 
 SHOWCASE = [
+    ("ParastooSeir", "AVIATION & TRAVEL TECHNOLOGY", "Requirements · technical & aviation advisory", "#f5c674"),
+    ("WordRava", "AI × WORDPRESS", "MCP-powered WordPress management", "#6ee4d4"),
     ("RasafamCRM", "ENTERPRISE SYSTEMS", "Customer operations & workflow automation", "#63e6be"),
-    ("Kherad AI", "AI INFRASTRUCTURE", "Self-hosted inference & intelligent orchestration", "#9d8cff"),
-    ("4U Energy Sharing", "ENERGY TECHNOLOGY", "Community-driven energy sharing tools", "#74b9ff"),
-    ("Danial Pardaz", "DIGITAL PLATFORMS", "Business websites & digital product experiences", "#ffc68b"),
+    ("Kherad AI", "AI INFRASTRUCTURE", "Self-hosted AI & workflow orchestration", "#9d8cff"),
+    ("4U Energy Sharing", "ENERGY TECHNOLOGY", "Community energy sharing & matching", "#74b9ff"),
+    ("Danial Pardaz", "DIGITAL PLATFORMS", "Business websites & digital experiences", "#ffc68b"),
 ]
 
 
@@ -78,7 +80,7 @@ def public_projects():
             "focus": str(label.get("focus") or repo.get("description") or "Public repository"),
             "url": f"https://github.com/{USERNAME}/{quote(name, safe='-_.')}",
         })
-    return sorted(result, key=lambda item: item["name"].lower())
+    return sorted(result, key=lambda item: (item["name"] != "WordRava-for-ChatGPT", item["name"].lower()))
 
 
 def svg_text(value, max_width=48):
@@ -88,11 +90,14 @@ def svg_text(value, max_width=48):
 def make_map(repos):
     cols, card_w, card_h = 2, 562, 160
     public_rows = max(1, (len(repos) + 1) // 2)
-    height = 680 + public_rows * 89 + 45
+    showcase_rows = (len(SHOWCASE) + cols - 1) // cols
+    separator_y = 154 + showcase_rows * 186 + 29
+    public_y = separator_y + 77
+    height = public_y + public_rows * 89 + 93
     s = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 {height}" role="img" aria-label="Selected work and public repositories">',
         '<title>Shayan Ostovar: project landscape</title>',
-        '<desc>Four selected case studies and an automatically updated set of public GitHub projects.</desc>',
+        '<desc>Featured consulting and product work, plus an automatically updated set of public GitHub projects.</desc>',
         '<defs>',
         '  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101b32"/><stop offset="1" stop-color="#07101f"/></linearGradient>',
         '  <linearGradient id="stroke" x1="0" x2="1"><stop stop-color="#8b8df9"/><stop offset="1" stop-color="#4dd4c5"/></linearGradient>',
@@ -100,28 +105,30 @@ def make_map(repos):
         f'<rect width="1280" height="{height}" rx="26" fill="url(#bg)"/>',
         '<rect x="24" y="24" width="1232" height="100" rx="19" fill="#16243d" stroke="#2a3e5f"/>',
         '<text x="62" y="67" fill="#9ed8ed" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">PROJECT LANDSCAPE</text>',
-        '<text x="62" y="98" fill="#f1f6ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Business analysis → dependable digital systems</text>',
+        '<text x="62" y="98" fill="#f1f6ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Business analysis · Aviation advisory · Digital products</text>',
         '<rect x="1100" y="45" width="115" height="40" rx="20" fill="#213654"/>',
         '<text x="1157" y="71" text-anchor="middle" fill="#a6e4dc" font-family="Arial,sans-serif" font-size="15" font-weight="700">SELECTED</text>',
     ]
     for i, (title, group, description, color) in enumerate(SHOWCASE):
         x, y = 62 + (i % cols) * 594, 154 + (i // cols) * 186
+        outline = color if i == 0 else "#324562"
+        stroke_width = 2 if i == 0 else 1
         s += [
-            f'<rect x="{x}" y="{y}" width="{card_w}" height="{card_h}" rx="18" fill="#16243c" stroke="#324562"/>',
+            f'<rect x="{x}" y="{y}" width="{card_w}" height="{card_h}" rx="18" fill="#16243c" stroke="{outline}" stroke-width="{stroke_width}"/>',
             f'<rect x="{x}" y="{y+20}" width="5" height="120" rx="2.5" fill="{color}"/>',
             f'<text x="{x+27}" y="{y+42}" fill="{color}" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">{html.escape(group)}</text>',
             f'<text x="{x+27}" y="{y+90}" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="29" font-weight="700">{html.escape(title)}</text>',
             f'<text x="{x+27}" y="{y+127}" fill="#adbed8" font-family="Arial,sans-serif" font-size="17">{html.escape(description)}</text>',
         ]
     s += [
-        '<line x1="62" x2="1218" y1="555" y2="555" stroke="#38506e"/>',
-        '<text x="62" y="605" fill="#f0f5ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Public GitHub projects</text>',
-        f'<text x="1218" y="603" text-anchor="end" fill="#88a9c6" font-family="Arial,sans-serif" font-size="16">{len(repos)} PUBLIC REPOSITORIES</text>',
+        f'<line x1="62" x2="1218" y1="{separator_y}" y2="{separator_y}" stroke="#38506e"/>',
+        f'<text x="62" y="{separator_y+50}" fill="#f0f5ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Public GitHub projects</text>',
+        f'<text x="1218" y="{separator_y+48}" text-anchor="end" fill="#88a9c6" font-family="Arial,sans-serif" font-size="16">{len(repos)} PUBLIC REPOSITORIES</text>',
     ]
     if not repos:
-        s.append('<text x="78" y="683" fill="#adbed8" font-family="Arial,sans-serif" font-size="18">No public projects available at this time.</text>')
+        s.append(f'<text x="78" y="{public_y+51}" fill="#adbed8" font-family="Arial,sans-serif" font-size="18">No public projects available at this time.</text>')
     for i, repo in enumerate(repos):
-        x, y = 62 + (i % cols) * 594, 632 + (i // cols) * 89
+        x, y = 62 + (i % cols) * 594, public_y + (i // cols) * 89
         s += [
             f'<rect x="{x}" y="{y}" width="{card_w}" height="75" rx="13" fill="#142238" stroke="#2e465e"/>',
             f'<circle cx="{x+25}" cy="{y+38}" r="6" fill="#52d0bc"/>',
@@ -129,7 +136,7 @@ def make_map(repos):
             f'<text x="{x+43}" y="{y+57}" fill="#a6b6cd" font-family="Arial,sans-serif" font-size="14">{svg_text(repo["focus"], 59)}</text>',
         ]
     s += [
-        f'<text x="62" y="{height-29}" fill="#7e99b8" font-family="Arial,sans-serif" font-size="14">Selected case studies are privately maintained · Public repositories update automatically</text>',
+        f'<text x="62" y="{height-29}" fill="#7e99b8" font-family="Arial,sans-serif" font-size="14">Selected work includes consulting and product development · Public repositories update automatically</text>',
         '</svg>',
     ]
     return "\n".join(s) + "\n"
@@ -145,9 +152,9 @@ def dynamic_block(repos):
         START,
         "## 🌐 Public Work & Project Map",
         "",
-        "A curated view of my work, plus an **automatically updated** index of public repositories.",
+        "A visual overview of selected professional work, plus an **automatically updated** index of public repositories.",
         "",
-        '<p align="center"><img width="100%" src="https://raw.githubusercontent.com/shayanostovar/shayanostovar/main/assets/project-ecosystem.svg" alt="A map of four selected projects and my public GitHub repositories" /></p>',
+        '<p align="center"><img width="100%" src="https://raw.githubusercontent.com/shayanostovar/shayanostovar/main/assets/project-ecosystem.svg" alt="Featured consulting and product work, plus public GitHub repositories" /></p>',
         "",
         "### Public repositories",
         "",
@@ -161,7 +168,7 @@ def dynamic_block(repos):
         lines.append("| _No public repositories listed_ | — |")
     lines.extend([
         "",
-        "<sub>Only publicly visible, non-archived repositories are listed. Private code and internal repository names are never indexed.</sub>",
+        "<sub>The automated index includes only public, non-archived, non-fork repositories. Featured professional work is curated separately; private source code is not published.</sub>",
         "",
         END,
     ])
