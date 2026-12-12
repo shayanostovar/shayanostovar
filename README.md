@@ -102,6 +102,7 @@ A visual overview of selected professional work, plus an **automatically updated
 | [WordRava for ChatGPT](https://github.com/shayanostovar/WordRava-for-ChatGPT) | WordPress management via MCP, OAuth and native operations |
 | [Hafez Fortune · Yalda Night](https://github.com/shayanostovar/Fal-e-HafezGenerator-YaldaNight) | A Persian RTL web experience for seasonal engagement |
 | [Faranegar Behavior](https://github.com/shayanostovar/FaranegarBehavior) | Business workflow and application test artifacts |
+| [ShayanOstovarResume](https://github.com/shayanostovar/ShayanOstovarResume) | ShayanOstovarResume |
 | [Travel Tech CRM & Workflow Strategy](https://github.com/shayanostovar/TravelTechCrm-WorkFlowOptimization) | CRM strategy, sales processes and KPI frameworks |
 
 <sub>The automated index includes only public, non-archived, non-fork repositories. Featured professional work is curated separately; private source code is not published.</sub>

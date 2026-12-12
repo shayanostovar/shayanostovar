@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1089" role="img" aria-label="Selected work and public repositories">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1178" role="img" aria-label="Selected work and public repositories">
 <title>Shayan Ostovar: project landscape</title>
 <desc>Selected project delivery and independent products, plus an automatically updated set of public GitHub projects.</desc>
 <defs>
   <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101b32"/><stop offset="1" stop-color="#07101f"/></linearGradient>
   <linearGradient id="stroke" x1="0" x2="1"><stop stop-color="#8b8df9"/><stop offset="1" stop-color="#4dd4c5"/></linearGradient>
 </defs>
-<rect width="1280" height="1089" rx="26" fill="url(#bg)"/>
+<rect width="1280" height="1178" rx="26" fill="url(#bg)"/>
 <rect x="24" y="24" width="1232" height="100" rx="19" fill="#16243d" stroke="#2a3e5f"/>
 <text x="62" y="67" fill="#9ed8ed" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">PROJECT LANDSCAPE</text>
 <text x="62" y="98" fill="#f1f6ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Project management · Digital transformation · Software delivery</text>
@@ -43,7 +43,7 @@
 <text x="683" y="653" fill="#adbed8" font-family="Arial,sans-serif" font-size="17">Donor management · payments · fundraising</text>
 <line x1="62" x2="1218" y1="741" y2="741" stroke="#38506e"/>
 <text x="62" y="791" fill="#f0f5ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Public GitHub projects</text>
-<text x="1218" y="789" text-anchor="end" fill="#88a9c6" font-family="Arial,sans-serif" font-size="16">4 PUBLIC REPOSITORIES</text>
+<text x="1218" y="789" text-anchor="end" fill="#88a9c6" font-family="Arial,sans-serif" font-size="16">5 PUBLIC REPOSITORIES</text>
 <rect x="62" y="818" width="562" height="75" rx="13" fill="#142238" stroke="#2e465e"/>
 <circle cx="87" cy="856" r="6" fill="#52d0bc"/>
 <text x="105" y="850" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="18" font-weight="700">WordRava for ChatGPT</text>
@@ -58,7 +58,11 @@
 <text x="105" y="964" fill="#a6b6cd" font-family="Arial,sans-serif" font-size="14">Business workflow and application test artifacts</text>
 <rect x="656" y="907" width="562" height="75" rx="13" fill="#142238" stroke="#2e465e"/>
 <circle cx="681" cy="945" r="6" fill="#52d0bc"/>
-<text x="699" y="939" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Travel Tech CRM &amp; Workflow Strategy</text>
-<text x="699" y="964" fill="#a6b6cd" font-family="Arial,sans-serif" font-size="14">CRM strategy, sales processes and KPI frameworks</text>
-<text x="62" y="1060" fill="#7e99b8" font-family="Arial,sans-serif" font-size="14">Selected work includes project leadership and product development · Public repositories update automatically</text>
+<text x="699" y="939" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="18" font-weight="700">ShayanOstovarResume</text>
+<text x="699" y="964" fill="#a6b6cd" font-family="Arial,sans-serif" font-size="14">ShayanOstovarResume</text>
+<rect x="62" y="996" width="562" height="75" rx="13" fill="#142238" stroke="#2e465e"/>
+<circle cx="87" cy="1034" r="6" fill="#52d0bc"/>
+<text x="105" y="1028" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Travel Tech CRM &amp; Workflow Strategy</text>
+<text x="105" y="1053" fill="#a6b6cd" font-family="Arial,sans-serif" font-size="14">CRM strategy, sales processes and KPI frameworks</text>
+<text x="62" y="1149" fill="#7e99b8" font-family="Arial,sans-serif" font-size="14">Selected work includes project leadership and product development · Public repositories update automatically</text>
 </svg>
