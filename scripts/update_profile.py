@@ -20,12 +20,12 @@ CONFIG = ROOT / "profile-projects.json"
 START, END = "<!-- AUTO:START -->", "<!-- AUTO:END -->"
 
 SHOWCASE = [
-    ("ParastooSeir", "AVIATION & TRAVEL TECHNOLOGY", "Requirements · technical & aviation advisory", "#f5c674"),
+    ("ParastooSeir", "AVIATION & TRAVEL TECHNOLOGY", "Booking platforms · supplier integrations · delivery", "#f5c674"),
     ("WordRava", "AI × WORDPRESS", "MCP-powered WordPress management", "#6ee4d4"),
     ("RasafamCRM", "ENTERPRISE SYSTEMS", "Customer operations & workflow automation", "#63e6be"),
     ("Kherad AI", "AI INFRASTRUCTURE", "Self-hosted AI & workflow orchestration", "#9d8cff"),
     ("4U Energy Sharing", "ENERGY TECHNOLOGY", "Community energy sharing & matching", "#74b9ff"),
-    ("Danial Pardaz", "DIGITAL PLATFORMS", "Business websites & digital experiences", "#ffc68b"),
+    ("CRM & Donation Platform", "SOCIAL IMPACT TECHNOLOGY", "Donor management · payments · fundraising", "#ffc68b"),
 ]
 
 
@@ -97,7 +97,7 @@ def make_map(repos):
     s = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 {height}" role="img" aria-label="Selected work and public repositories">',
         '<title>Shayan Ostovar: project landscape</title>',
-        '<desc>Featured consulting and product work, plus an automatically updated set of public GitHub projects.</desc>',
+        '<desc>Selected project delivery and independent products, plus an automatically updated set of public GitHub projects.</desc>',
         '<defs>',
         '  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101b32"/><stop offset="1" stop-color="#07101f"/></linearGradient>',
         '  <linearGradient id="stroke" x1="0" x2="1"><stop stop-color="#8b8df9"/><stop offset="1" stop-color="#4dd4c5"/></linearGradient>',
@@ -105,7 +105,7 @@ def make_map(repos):
         f'<rect width="1280" height="{height}" rx="26" fill="url(#bg)"/>',
         '<rect x="24" y="24" width="1232" height="100" rx="19" fill="#16243d" stroke="#2a3e5f"/>',
         '<text x="62" y="67" fill="#9ed8ed" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">PROJECT LANDSCAPE</text>',
-        '<text x="62" y="98" fill="#f1f6ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Business analysis · Aviation advisory · Digital products</text>',
+        '<text x="62" y="98" fill="#f1f6ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Project management · Digital transformation · Software delivery</text>',
         '<rect x="1100" y="45" width="115" height="40" rx="20" fill="#213654"/>',
         '<text x="1157" y="71" text-anchor="middle" fill="#a6e4dc" font-family="Arial,sans-serif" font-size="15" font-weight="700">SELECTED</text>',
     ]
@@ -136,7 +136,7 @@ def make_map(repos):
             f'<text x="{x+43}" y="{y+57}" fill="#a6b6cd" font-family="Arial,sans-serif" font-size="14">{svg_text(repo["focus"], 59)}</text>',
         ]
     s += [
-        f'<text x="62" y="{height-29}" fill="#7e99b8" font-family="Arial,sans-serif" font-size="14">Selected work includes consulting and product development · Public repositories update automatically</text>',
+        f'<text x="62" y="{height-29}" fill="#7e99b8" font-family="Arial,sans-serif" font-size="14">Selected work includes project leadership and product development · Public repositories update automatically</text>',
         '</svg>',
     ]
     return "\n".join(s) + "\n"
@@ -154,7 +154,7 @@ def dynamic_block(repos):
         "",
         "A visual overview of selected professional work, plus an **automatically updated** index of public repositories.",
         "",
-        '<p align="center"><img width="100%" src="https://raw.githubusercontent.com/shayanostovar/shayanostovar/main/assets/project-ecosystem.svg" alt="Featured consulting and product work, plus public GitHub repositories" /></p>',
+        '<p align="center"><img width="100%" src="https://raw.githubusercontent.com/shayanostovar/shayanostovar/main/assets/project-ecosystem.svg" alt="Selected project delivery and independent products, plus public GitHub repositories" /></p>',
         "",
         "### Public repositories",
         "",

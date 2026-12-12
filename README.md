@@ -1,77 +1,90 @@
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/shayanostovar/shayanostovar/main/assets/profile-hero.svg" alt="Shayan Ostovar — ICT Business Analyst, Technical and Aviation Consultant" />
+  <img width="100%" src="https://raw.githubusercontent.com/shayanostovar/shayanostovar/main/assets/profile-hero.svg" alt="Shayan Ostovar — IT Project Manager | Digital Transformation | Business Analysis" />
 
-  **Business Analysis** · **Aviation & Travel Technology** · **Solution Design** · **AI & Automation**
+  **IT Project Management** · **Digital Transformation** · **Business Analysis** · **Agile & Hybrid Delivery**
 
-  [![GitHub followers](https://img.shields.io/github/followers/shayanostovar?label=Followers&style=flat-square&logo=github)](https://github.com/shayanostovar?tab=followers)
-  [![WordRava](https://img.shields.io/badge/WordRava-View%20project-0f766e?style=flat-square&logo=wordpress&logoColor=white)](https://github.com/shayanostovar/WordRava-for-ChatGPT)
+  [LinkedIn](https://www.linkedin.com/in/shayanostovar/) · [WordRava](https://wordrava.shayanostovar.com) · [Public repositories](https://github.com/shayanostovar?tab=repositories)
 </div>
 
 ## About me
 
-I'm **Shayan Ostovar**, an **ICT Business Analyst** and **Technical & Aviation Consultant** working at the intersection of business operations, software engineering and digital product development.
+I'm **Shayan Ostovar**, an **IT Project Manager** with 10 years of experience in IT and business systems, including software delivery, business analysis and digital transformation.
 
-I translate complex business requirements into actionable specifications, system designs and technology roadmaps. My work spans travel technology, enterprise CRM, AI-enabled automation, WordPress integrations and energy technology. I collaborate with development teams on business logic, technical decisions, implementation priorities and quality, and build digital products of my own.
+I lead cross-functional delivery from business discovery and requirements through solution design, implementation, user acceptance testing (UAT), release and continuous improvement. My experience spans travel technology, enterprise CRM, energy technology and AI-enabled automation.
 
-## ✈️ Featured professional contribution — ParastooSeir
+I currently lead IT operations and software delivery at Parastoo Seir and manage digital projects remotely for Germany-based 4U-Group GmbH. I also initiate and lead the development of independent software products.
 
-**ICT Business Analysis · Technical Consulting · Aviation & Travel Technology**
+**Open to IT project management and digital transformation opportunities in Germany and the EU.**
 
-ParastooSeir is a travel technology project where my contribution focuses on defining work for the engineering team and providing technical and aviation-domain guidance.
+## Professional experience
 
-- **Requirements & delivery:** translate business needs into functional requirements, define development tasks and clarify priorities.
-- **Aviation domain expertise:** advise on travel and flight-related business logic, reservation workflows and operational requirements.
-- **Technical consulting:** contribute to solution design, evaluate proposed approaches and help align technical decisions with business needs.
-- **Cross-functional collaboration:** bridge business stakeholders and software developers to support delivery and functional validation.
+### Parastoo Seir Tour & Travel Agency | March 2016 – Present
 
-> My role on ParastooSeir is business analysis and technical/aviation consulting, not the project's software developer. Implementation is carried out by the development team.
+**Head of Information Technology Department** · May 2023 – Present
 
-## 🚀 Selected products & projects
+- Oversee IT operations, cross-functional teams, software delivery and project budgets, reporting directly to the CEO.
+- Led the development of the next-generation B2B/B2C travel booking platform and the design and implementation of RasafamCRM.
+- Manage supplier API integrations, technical requirements, testing and release priorities.
+- Introduced AI-assisted email automation for customer request analysis and travel quotations.
 
-| Project | Focus and contribution |
+Earlier roles: **IT Project Manager & Business Analyst** (2020–2023) · **CRM & Digital Operations Coordinator** (2018–2020) · **Information Technology Coordinator** (2016–2018).
+
+My role in the travel platform is project leadership, business analysis and technical/domain guidance; software implementation is carried out by the engineering team.
+
+### 4U-Group GmbH | June 2026 – Present
+
+**IT Project Manager** · Part-time, remote
+
+- Initiated and led development of an energy-sharing management platform, covering requirements, competitor research and regulatory considerations with stakeholders.
+- Managed the solar PV calculator and website redevelopment, including restructuring 24 service offerings, hosting migration and SEO.
+- Work directly with the CEO, COO and CTO to define requirements and prioritise delivery.
+
+### Pouya Hamyaran Farhang-O-Honar | April 2019 – April 2024
+
+**IT Project Manager & Technology Consultant** · Part-time
+
+- Led delivery of an integrated CRM and online donation platform supporting 50+ educational projects and five fundraising campaigns.
+- Defined donor management, payment and reporting workflows; coordinated development, testing and implementation.
+
+Earlier experience: **Sales & Marketing Specialist**, Wodewa Iran (2014–2016), covering B2B sales, market research and digital sales channels.
+
+## Selected project portfolio
+
+| Project | My contribution |
 |:--|:--|
-| **[WordRava for ChatGPT](https://github.com/shayanostovar/WordRava-for-ChatGPT)** | Creator of a WordPress integration platform connecting AI assistants to WordPress through MCP, OAuth and native operations. |
-| **RasafamCRM** | Enterprise CRM, business process modelling, integrations and workflow automation. |
-| **Kherad AI** | Self-hosted AI, model routing, intelligent job orchestration and GPU-enabled workloads. |
-| **4U Energy Sharing** | Energy technology, community workflows, provider/consumer matching and location-aware solution design. |
-| **Danial Pardaz** | Digital platforms, business websites and administrative systems. |
+| **Online Travel Booking Platform** | Led delivery of B2B/B2C flight and hotel booking, supplier API integrations, account and credit workflows, white-label solutions, UAT and releases. |
+| **RasafamCRM** | Led design and implementation of an enterprise CRM connecting sales, accounting, customer service, telephony and travel reservation workflows. |
+| **4U Energy Sharing** | Initiated and led delivery planning for a platform connecting energy providers and consumers, including geographic matching and privacy requirements. |
+| **4U Digital Platform & Solar PV Calculator** | Managed digital redevelopment, service structure, calculator delivery, hosting migration and SEO. |
+| **CRM & Online Donation Platform** | Led delivery of donor management, online payments and fundraising operations. |
+| **Kherad AI** | Independent project: led development of an AI orchestration platform combining local models and external AI services for document analysis, automation and content generation. |
+| **[WordRava](https://github.com/shayanostovar/WordRava-for-ChatGPT)** | Independent project: initiated and led development of an MCP-based SaaS product for WordPress management through ChatGPT, including product requirements, access controls, subscriptions, releases and feedback. |
 
-<sub>Selected professional work and product case studies include projects with privately maintained source code. Public code is linked where available.</sub>
+<sub>Professional and independent project summaries describe my contribution, not a claim of sole software authorship. Proprietary source code and internal repositories remain private.</sub>
 
-## Areas of expertise
+## Core competencies
 
-| Business & delivery | Technology & domains |
-|:--|:--|
-| Requirements engineering & functional specifications | Aviation, travel & reservation systems |
-| Business process modelling & workflow optimization | Enterprise CRM & software integrations |
-| Solution design & technical consulting | AI platforms, LLM orchestration & MCP |
-| Task definition, prioritization & stakeholder alignment | API design, databases & automation |
-| Functional validation & continuous improvement | Digital products, WordPress & energy technology |
+| Project delivery | Business analysis | Technical & domain knowledge |
+|:--|:--|:--|
+| Scope, resource and budget planning | Requirements elicitation | REST APIs & systems integration |
+| Agile/Scrum & hybrid delivery | Process mapping & workflow design | CRM & travel reservation systems |
+| Stakeholder management | Digital transformation | SQL Server & business systems |
+| Risk & dependency management | Product prioritisation | AI/LLM integration & MCP |
+| UAT & release planning | KPI & operational reporting | Energy technology, WordPress & IT infrastructure |
 
-**How I work:** Discover → Analyze → Specify → Design → Deliver → Validate → Improve
+**Delivery tools:** Jira · Trello · GitHub
 
-## 🛠️ Technology toolkit
+**Technical exposure:** REST APIs · SQL Server · Microsoft Dynamics · VTiger · WordPress · LLM integrations · MCP · Networking & VoIP
 
-**Application development & integration**
+**Delivery approach:** Discover → Define → Prioritise → Deliver → Validate → Improve
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+## Professional development
 
-**AI, automation & infrastructure**
+- Microsoft Business Analyst Professional
+- AI for Business Applications
+- AI for Data Analysis
 
-![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-0f766e?style=flat-square)
-![Ollama](https://img.shields.io/badge/Ollama-Local%20AI-24292F?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+**Languages:** Persian (native) · English (professional working proficiency) · German (A1)
 
 ---
 
@@ -80,7 +93,7 @@ ParastooSeir is a travel technology project where my contribution focuses on def
 
 A visual overview of selected professional work, plus an **automatically updated** index of public repositories.
 
-<p align="center"><img width="100%" src="https://raw.githubusercontent.com/shayanostovar/shayanostovar/main/assets/project-ecosystem.svg" alt="Featured consulting and product work, plus public GitHub repositories" /></p>
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/shayanostovar/shayanostovar/main/assets/project-ecosystem.svg" alt="Selected project delivery and independent products, plus public GitHub repositories" /></p>
 
 ### Public repositories
 
@@ -97,22 +110,22 @@ A visual overview of selected professional work, plus an **automatically updated
 
 ---
 
-## 👾 Contribution Arcade
+<details>
+  <summary>GitHub contribution activity</summary>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shayanostovar/shayanostovar/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shayanostovar/shayanostovar/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man animation of my GitHub contribution activity" src="https://raw.githubusercontent.com/shayanostovar/shayanostovar/output/pacman-contribution-graph.svg" />
-</picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shayanostovar/shayanostovar/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shayanostovar/shayanostovar/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man animation of my GitHub contribution activity" src="https://raw.githubusercontent.com/shayanostovar/shayanostovar/output/pacman-contribution-graph.svg" />
+  </picture>
 
-<sub>Contributions animate through a daily GitHub Actions workflow.</sub>
+  <sub>Contributions animate through a daily GitHub Actions workflow.</sub>
+</details>
 
 ---
 
 <div align="center">
-  <strong>Business problems. Practical technology. Better systems.</strong>
+  <strong>Align business goals with technology. Lead delivery. Build better systems.</strong>
 
-  Interested in discussing business analysis, aviation technology, enterprise software or AI-enabled products?
-
-  <a href="https://github.com/shayanostovar">Connect on GitHub</a> · <a href="https://github.com/shayanostovar/WordRava-for-ChatGPT">Explore WordRava</a>
+  <a href="https://www.linkedin.com/in/shayanostovar/">Connect on LinkedIn</a> · <a href="https://wordrava.shayanostovar.com">Explore WordRava</a>
 </div>

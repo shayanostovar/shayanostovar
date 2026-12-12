@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1089" role="img" aria-label="Selected work and public repositories">
 <title>Shayan Ostovar: project landscape</title>
-<desc>Featured consulting and product work, plus an automatically updated set of public GitHub projects.</desc>
+<desc>Selected project delivery and independent products, plus an automatically updated set of public GitHub projects.</desc>
 <defs>
   <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101b32"/><stop offset="1" stop-color="#07101f"/></linearGradient>
   <linearGradient id="stroke" x1="0" x2="1"><stop stop-color="#8b8df9"/><stop offset="1" stop-color="#4dd4c5"/></linearGradient>
@@ -8,14 +8,14 @@
 <rect width="1280" height="1089" rx="26" fill="url(#bg)"/>
 <rect x="24" y="24" width="1232" height="100" rx="19" fill="#16243d" stroke="#2a3e5f"/>
 <text x="62" y="67" fill="#9ed8ed" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">PROJECT LANDSCAPE</text>
-<text x="62" y="98" fill="#f1f6ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Business analysis · Aviation advisory · Digital products</text>
+<text x="62" y="98" fill="#f1f6ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Project management · Digital transformation · Software delivery</text>
 <rect x="1100" y="45" width="115" height="40" rx="20" fill="#213654"/>
 <text x="1157" y="71" text-anchor="middle" fill="#a6e4dc" font-family="Arial,sans-serif" font-size="15" font-weight="700">SELECTED</text>
 <rect x="62" y="154" width="562" height="160" rx="18" fill="#16243c" stroke="#f5c674" stroke-width="2"/>
 <rect x="62" y="174" width="5" height="120" rx="2.5" fill="#f5c674"/>
 <text x="89" y="196" fill="#f5c674" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">AVIATION &amp; TRAVEL TECHNOLOGY</text>
 <text x="89" y="244" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="29" font-weight="700">ParastooSeir</text>
-<text x="89" y="281" fill="#adbed8" font-family="Arial,sans-serif" font-size="17">Requirements · technical &amp; aviation advisory</text>
+<text x="89" y="281" fill="#adbed8" font-family="Arial,sans-serif" font-size="17">Booking platforms · supplier integrations · delivery</text>
 <rect x="656" y="154" width="562" height="160" rx="18" fill="#16243c" stroke="#324562" stroke-width="1"/>
 <rect x="656" y="174" width="5" height="120" rx="2.5" fill="#6ee4d4"/>
 <text x="683" y="196" fill="#6ee4d4" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">AI × WORDPRESS</text>
@@ -38,9 +38,9 @@
 <text x="89" y="653" fill="#adbed8" font-family="Arial,sans-serif" font-size="17">Community energy sharing &amp; matching</text>
 <rect x="656" y="526" width="562" height="160" rx="18" fill="#16243c" stroke="#324562" stroke-width="1"/>
 <rect x="656" y="546" width="5" height="120" rx="2.5" fill="#ffc68b"/>
-<text x="683" y="568" fill="#ffc68b" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">DIGITAL PLATFORMS</text>
-<text x="683" y="616" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="29" font-weight="700">Danial Pardaz</text>
-<text x="683" y="653" fill="#adbed8" font-family="Arial,sans-serif" font-size="17">Business websites &amp; digital experiences</text>
+<text x="683" y="568" fill="#ffc68b" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">SOCIAL IMPACT TECHNOLOGY</text>
+<text x="683" y="616" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="29" font-weight="700">CRM &amp; Donation Platform</text>
+<text x="683" y="653" fill="#adbed8" font-family="Arial,sans-serif" font-size="17">Donor management · payments · fundraising</text>
 <line x1="62" x2="1218" y1="741" y2="741" stroke="#38506e"/>
 <text x="62" y="791" fill="#f0f5ff" font-family="Arial,sans-serif" font-size="24" font-weight="700">Public GitHub projects</text>
 <text x="1218" y="789" text-anchor="end" fill="#88a9c6" font-family="Arial,sans-serif" font-size="16">4 PUBLIC REPOSITORIES</text>
@@ -60,5 +60,5 @@
 <circle cx="681" cy="945" r="6" fill="#52d0bc"/>
 <text x="699" y="939" fill="#f2f6ff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Travel Tech CRM &amp; Workflow Strategy</text>
 <text x="699" y="964" fill="#a6b6cd" font-family="Arial,sans-serif" font-size="14">CRM strategy, sales processes and KPI frameworks</text>
-<text x="62" y="1060" fill="#7e99b8" font-family="Arial,sans-serif" font-size="14">Selected work includes consulting and product development · Public repositories update automatically</text>
+<text x="62" y="1060" fill="#7e99b8" font-family="Arial,sans-serif" font-size="14">Selected work includes project leadership and product development · Public repositories update automatically</text>
 </svg>
